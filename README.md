@@ -26,6 +26,7 @@ Sempre aprendendo algo novo, e uso **IA no dia a dia de desenvolvimento** para p
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTggNiAyIDEybDYgNk0xNiA2bDYgNi02IDYiLz48L3N2Zz4%3D)
 
 ### 🚀 Projeto em destaque
 **[💰 Controle de Finanças](https://github.com/caike7735-sys/controle-financas)**: app de finanças pessoais offline-first que roda **na web (PWA)** e no Android, com API FastAPI, sincronização automática, gastos fixos com parcelas, dívidas e cofres.
